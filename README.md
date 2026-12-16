@@ -4,7 +4,7 @@ A Biorouter extension for Adaptyv Foundry.
 
 Read Adaptyv Foundry targets, sequences, experiments, quotes and results, and make writes that Biorouter asks you to approve. Your token goes only to devs.adaptyvbio.com.
 
-Current version: **0.2.1**
+Current version: **0.2.2**
 
 This is a Biorouter extension (a `.brxt` bundle) built on the BRXT adapter kit
 1.0.1. Install it from BAAM in Biorouter, or from a file:
